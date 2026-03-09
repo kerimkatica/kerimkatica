@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 👋 Hi, I'm Kerim!
 🎓 Master's student at the Faculty of Traffic and Communications in Sarajevo<br>📫 How to reach me: kera.katica@gmail.com<br>
 
 
